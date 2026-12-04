@@ -1,0 +1,3 @@
+# Needed by ping_hosts.py
+pyyaml>=6.0
+
